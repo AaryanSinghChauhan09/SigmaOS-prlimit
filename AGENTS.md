@@ -1,4 +1,4 @@
-# AGENTS.md — prlimit
+# AGENTS.md — SigmaOS-prlimit
 
 ## Build & Test
 
