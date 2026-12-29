@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-SigmaOS-prlimit
+# STATUS — SigmaOS-prlimit
 
 ## Maturity
 

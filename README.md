@@ -1,4 +1,4 @@
-# SigmaOS-SigmaOS-prlimit
+# SigmaOS-prlimit
 
 `prlimit` shows or changes the resource limits of a process — a
 faithful port of util-linux `prlimit(1)` (2.41 semantics).
