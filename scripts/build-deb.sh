@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: prlimit — show or change process resource limits
- prlimit — show or change process resource limits
+ SigmaOS component: prlimit — show or change process resource limits
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
