@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-prlimit"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos_prlimit" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos-prlimit" \
         "${STAGE}/usr/bin/sigmaos-prlimit"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-prlimit/copyright"
