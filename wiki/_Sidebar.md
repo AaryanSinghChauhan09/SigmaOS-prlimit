@@ -1,6 +1,7 @@
 ## SigmaOS-prlimit
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-prlimit — Development Plan
 - [prlimit_Wiki](prlimit_Wiki.md) — SigmaOS-prlimit Component Wiki
 
 ## Fleet
